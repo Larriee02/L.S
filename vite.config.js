@@ -20,5 +20,8 @@ export default defineConfig({
       },
     },
   },
-  base: '/',
+  // Base path for the built assets when deploying to GitHub Pages for the
+  // repository `L.S`. GitHub Pages serves the site at
+  // https://<username>.github.io/L.S/, so set the base accordingly.
+  base: '/L.S/',
 })
